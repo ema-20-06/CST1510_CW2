@@ -9,7 +9,7 @@ import random
 import streamlit as st
 from PIL import Image, ImageDraw, ImageFont
 
-from app_model.db import DatabaseManager
+from app_model.db import DatabaseManager, connect_database
 from app_model.schema import create_user_table
 from app_model.session import init_session, log_in, log_out
 from app_model.users import get_user, login_user, register_user

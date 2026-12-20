@@ -14,7 +14,7 @@ from app_model.schema import create_user_table
 from app_model.session import init_session, log_in, log_out
 from app_model.users import get_user, login_user, register_user
 
-st.set_page_config(page_title="GLOBAL COVID-19 DATA", layout="wide")
+st.set_page_config(page_title="GLOBAL COVID-19 DATA EXPLORER", layout="wide")
 init_session()
 
 db_manager = DatabaseManager()

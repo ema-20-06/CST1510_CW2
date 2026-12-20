@@ -6,7 +6,6 @@ Run it: streamlit run main.py
 
 import io
 import random
-import string
 import streamlit as st
 from PIL import Image, ImageDraw, ImageFont
 
@@ -15,7 +14,7 @@ from app_model.schema import create_user_table
 from app_model.session import init_session, log_in, log_out
 from app_model.users import get_user, login_user, register_user
 
-st.set_page_config(page_title="CST1510 Data App", layout="wide")
+st.set_page_config(page_title="GLOBAL COVID-19 DATA", layout="wide")
 init_session()
 
 
@@ -80,7 +79,7 @@ if "pending_user" not in st.session_state:
 conn = connect_database()
 create_user_table(conn)
 
-st.title("CST1510 Data App")
+st.title("GLOBAL COVID-19 DATA")
 
 #Fully logged in 
 if st.session_state["logged_in"]:

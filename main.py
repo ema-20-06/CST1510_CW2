@@ -83,7 +83,7 @@ if "pending_user" not in st.session_state:
 conn = connect_database()
 create_user_table(conn)
 
-st.title("GLOBAL COVID-19 DATA")
+st.title("GLOBAL COVID-19 DATA EXPLORER")
 
 #Fully logged in 
 if st.session_state["logged_in"]:
